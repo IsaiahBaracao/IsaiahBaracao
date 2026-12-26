@@ -59,7 +59,7 @@ A historical esports analytics project exploring professional VALORANT trends th
 
 ### 📊 GitHub Metrics
 
-<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%">
+![GitHub Metrics](./github-metrics.svg)
 
 ---
 

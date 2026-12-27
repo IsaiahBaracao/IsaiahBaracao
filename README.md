@@ -33,7 +33,8 @@ A Python-based research project examining 412 head-to-head chess games using sta
 An Arima-based statistical Analysis of crop trend and moisture behaviour in SOCCSKSARGEN regions of the last 40 years and prediction for the next 10 years
 
 [View
-Repository] 
+Repository](https://github.com/IsaiahBaracao/ARIMA-Crop-and-Weather-Forecast-Prediction-)
+
 ### 5. VALORANT Pro Meta Tracker (2021–2026)
 An esports analytics project exploring professional VALORANT trends, agent performance, map statistics, and competitive meta developments through interactive visualizations.
 

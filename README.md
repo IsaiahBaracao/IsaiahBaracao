@@ -13,27 +13,23 @@
 
 ## Projects
 <!-- Add links to your featured projects here. -->
-### 1. Professional Portfolio & Academic Credentials
-A collection of my resume, credentials, and academic background.
 
-[View Repository](https://github.com/IsaiahBaracao/Credentials-and-Resume)
-
-### 2. Academic Research Portfolio
+### 1. Academic Research Portfolio
 A compilation of quantitative and qualitative research works covering various academic topics.
 
 [View Repository](https://github.com/IsaiahBaracao/Research-Papers)
 
-### 3. Research Proposals & Conceptual Studies
+### 2. Research Proposals & Conceptual Studies
 A collection of theoretical research proposals, original ideas, and exploratory academic concepts.
 
 [View Repository](https://github.com/IsaiahBaracao/Research-Proposals-and-Ideas)
 
-### 4. Magnus vs. Hikaru: A Statistical Analysis of an Elite Chess Rivalry
+### 3. Magnus vs. Hikaru: A Statistical Analysis of an Elite Chess Rivalry
 A Python-based research project examining 412 head-to-head chess games using statistical modeling, historical data, and Stockfish engine analysis.
 
 [View Repository](https://github.com/IsaiahBaracao/Why-cant-Hikaru-just-beat-Magnus)
 
-### 5. VALORANT Pro Meta Tracker (2021–2026)
+### 4. VALORANT Pro Meta Tracker (2021–2026)
 An esports analytics project exploring professional VALORANT trends, agent performance, map statistics, and competitive meta developments through interactive visualizations.
 
 [View Live Dashboard](https://valorant-2021-2026-esports-meta-tracker-and-analyzer-mtegopzjd.streamlit.app/)

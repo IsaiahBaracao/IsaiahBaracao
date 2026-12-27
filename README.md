@@ -29,7 +29,12 @@ A Python-based research project examining 412 head-to-head chess games using sta
 
 [View Repository](https://github.com/IsaiahBaracao/Why-cant-Hikaru-just-beat-Magnus)
 
-### 4. VALORANT Pro Meta Tracker (2021–2026)
+### 4. ARIMA - STATISTICAL PREDICTION OF CROP TREND AND MOISURE BEHAVIOUR IN SOCCSKSARGEN REGION
+An Arima-based statistical Analysis of crop trend and moisture behaviour in SOCCSKSARGEN regions of the last 40 years and prediction for the next 10 years
+
+[View
+Repository] 
+### 5. VALORANT Pro Meta Tracker (2021–2026)
 An esports analytics project exploring professional VALORANT trends, agent performance, map statistics, and competitive meta developments through interactive visualizations.
 
 [View Live Dashboard](https://valorant-2021-2026-esports-meta-tracker-and-analyzer-mtegopzjd.streamlit.app/)
@@ -60,3 +65,4 @@ A historical esports analytics project exploring professional VALORANT trends th
 ---
 
 *Continuously learning, building, and exploring through data.*
+ 
